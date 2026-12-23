@@ -1,6 +1,6 @@
 // Flowers offline cache. Cache-first: once the app has been opened, it never needs the
 // internet again, even if the website is deleted later.
-const CACHE = 'flowers-3d-v7';
+const CACHE = 'flowers-3d-v12';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'flowers.bundle.js',
   'og-image.jpg',
